@@ -49,8 +49,8 @@ export const resume = {
           text: "Built a build-time lint gate that makes a recurring class of alarm defect unbuildable team-wide; led chaos engineering adoption.",
         },
         {
-          label: "AI Adoption",
-          text: "Took team use of AI-assisted development from ~20% to 80% through hands-on workshops; as ticket goal captain, helped cut MTTR from 24.3 to 7.3 days.",
+          label: "AI Tooling & Operations",
+          text: "Built an AI agent harness with Slack integration for orchestrating coding work from any device, shared with the team months before an official equivalent was adopted; as ticket goal captain, drove ticket-process changes that, with AI-assisted workflows, helped cut team MTTR from 24.3 to 7.3 days.",
         },
         {
           label: "Mentorship & Code Review",
